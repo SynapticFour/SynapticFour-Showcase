@@ -6,8 +6,9 @@
 
 ## Kurz
 
-Synaptic Four liefert **vier eigenständige Produkte** (Ferrum, ga4gh-infra, Solum, BioResearch Assistant) plus **freie Botschafter** (HelixTest, HELIOS). Glue ist GA4GH; Solum erweitert in die Klinik. **Kein Bundle-SKU.**
-Das **Showcase**-Repository ist ein Evidence-Pack (Demo- und Verifikationspfad) — kein Produkt.
+Vier Fragen. Wer ist diese Person? Das beantwortet ga4gh-infra. Darf sie diesen Fall jetzt sehen? Das entscheidet Solum bei der Anfrage. Ohne gültige Einwilligung kommt nichts zurück, und der Versuch steht im Protokoll. Kann jemand außen den Bericht prüfen? HELIOS siegelt eine Kopie des Zugriffsprotokolls und der Auswertungsberichte. Wo liegen Datei, Abfrage und Auswertung? Das ist Ferrum.
+
+Synaptic Four liefert diese Programme einzeln, plus den BioResearch Assistant und HelixTest. **Kein Bundle.** Das Showcase-Repository führt die gepinnten Stände zusammen und hält fest, was ein Lauf zeigt. Es ist kein Produkt.
 
 **Sofort starten (ohne Docker):**
 
@@ -24,11 +25,11 @@ open demo/verification/README.md      # eingefrorene Evidenz im Repo
 
 | Produkt / Repo | Zweck (eine Zeile) | Reife / Hinweis |
 |----------------|--------------------|-----------------|
-| **Ferrum** | GA4GH data/compute (DRS/WES/TES/…) | **Produkt** (BUSL) |
-| **ga4gh-infra** | Identity plane (Passports, DUO, ADS) | **Produkt**, Apache open-core — Co-Deploy via Demo `./run --with-infra` |
-| **Solum / Solum-Demo** | Klinische Overlay; Demo ist Proof | **Produkt** / Proof-Walkthrough |
+| **Ferrum** | Datei, Abfrage und Auswertung (DRS, WES, TES) | **Produkt** (BUSL) |
+| **ga4gh-infra** | Wer diese Person ist (Passports, DUO, ADS) | **Produkt**, Apache open-core — Co-Deploy via Demo `./run --with-infra` |
+| **Solum / Solum-Demo** | Ob diese Person diesen Fall jetzt sehen darf. Ohne Einwilligung kommt nichts zurück. | **Produkt** / Proof-Walkthrough |
 | **bioresearch-assistant (BRA)** | Researcher workbench | **Produkt** — optional im Showcase |
-| **HELIOS** | Pipeline-Audit (Datei-Ingest, kein Orchester) | **Freier Botschafter** (Apache), nicht SKU |
+| **HELIOS** | Siegel auf eine Kopie des Zugriffsprotokolls und der Auswertungsberichte. Für eine Datei, die schon vorliegt, eine signierte Prüfspur. HELIOS ruft keine anderen Programme auf. | **Freier Botschafter** (Apache), nicht SKU |
 | **HelixTest** | GA4GH-Conformance CLI | **Freier Botschafter** (Apache) |
 | **Ferrum-Lab-Kit** | Subset-Install für Ferrum | **Kommt mit Ferrum**, nicht separat |
 | **Ferrum-GA4GH-Demo** | Lokaler `./run` pipeline smoke | **Proof / Outreach** |
@@ -75,8 +76,9 @@ Details und Ehrlichkeit: [integration-verification.md](integration-verification.
 
 ## English — overview
 
-SynapticFour ships **on-premise-first** building blocks for genomic / biomedical workflows with GA4GH APIs, audit, and optional clinical authz/consent companion tooling.
-**Showcase** orchestrates sibling product checkouts for demos and claim verification — products stay separate repos.
+Four questions. Who is this person? ga4gh-infra. May they see this case now? Solum decides at the request. Without a valid consent, nothing is returned, and the attempt is logged. Can someone outside check the report? HELIOS seals a copy of the access log and of the analysis reports. Where are the file, the query, and the analysis? Ferrum.
+
+SynapticFour ships those programs separately, plus BioResearch Assistant and HelixTest. There is no bundle. This showcase runs the pinned revisions together and records what a run shows. It is not a product. The programs stay in their own repositories. The technical names (DRS, WES, TES, Passports) stay in the table below.
 
 **Start without Docker:**
 

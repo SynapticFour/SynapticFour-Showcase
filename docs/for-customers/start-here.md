@@ -1,6 +1,8 @@
 # Start here — try Synaptic Four in four steps
 
-*One page. Zero fluff. Pick how deep you want to go.*
+*One page. Pick how deep you want to go.*
+
+Vier Fragen, dann die Schritte. Wer ist diese Person? ga4gh-infra. Darf sie diesen Fall jetzt sehen? Solum. Kann jemand außen den Bericht prüfen? HELIOS. Wo liegen Datei, Abfrage und Auswertung? Ferrum. Die Tabelle darunter ist der Weg, das auf einem Laptop zu sehen. Die Befehle bleiben dieselben.
 
 [🇬🇧 English below](#english)
 
@@ -108,6 +110,8 @@ Smokes auch direkt in [Solum-Demo](https://github.com/SynapticFour/Solum-Demo) (
 <a name="english"></a>
 
 # Start here — try Synaptic Four in four steps
+
+Four questions, then the steps. Who is this person? ga4gh-infra. May they see this case now? Solum. Can someone outside check the report? HELIOS. Where are the file, the query, and the analysis? Ferrum. The table is how to watch that on a laptop. The commands stay the same.
 
 | Step | What | Time | Docker? |
 |------|------|------|---------|

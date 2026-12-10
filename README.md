@@ -2,6 +2,8 @@
 
 This showcase is a guided path through pinned product revisions, so a reader can see those revisions run together.
 
+Four questions, four programs. Who is this person? ga4gh-infra. May they see this case now? Solum decides at the request, and without a valid consent nothing is returned. Can someone outside check the report? HELIOS seals a copy of the access log and of the analysis reports. Where are the file, the query, and the analysis? Ferrum.
+
 For someone checking how the pinned products sit together, and for someone who needs the fixture checks without Docker.
 
 **Status: No public status is recorded.** The claims registry has no stage for this showcase. Calling it a reference demo describes the repository. That phrase is not one of the four public status labels.
@@ -14,7 +16,7 @@ For someone checking how the pinned products sit together, and for someone who n
 ## Limits
 
 - A green fixture job is not live proof of product `main`.
-- [PINNED_VERSIONS.txt](PINNED_VERSIONS.txt) was last refreshed on 2026-08-24. Those pins are the published demo, not live sibling HEAD. HELIOS is pinned at tag `v0.1.1`. That pin is the published demo. It is not a statement that the current HELIOS release is `v0.1.1`.
+- [PINNED_VERSIONS.txt](PINNED_VERSIONS.txt) was refreshed on 2026-12-10. HELIOS is tag `v0.1.3`. Solum-Demo main builds Solum `v0.1.2`. Ferrum-GA4GH-Demo main follows Ferrum `v0.3.24`. The golden path runs that demo with Nextflow, then HELIOS.
 - Solum and BioResearch Assistant are opt-in (`SHOWCASE_ENABLE_SOLUM=1` or `make solum-stage`).
 - A green run is a technical signal for this orchestrator and those pins. It is not a certificate and not a clinical pilot.
 - This repository is not legal advice and not GA4GH certification.
