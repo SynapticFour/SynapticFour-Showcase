@@ -2,6 +2,8 @@
 
 *Komposit und anonymisiert — basierend auf realen Anforderungen aus Gesprächen mit Institutionen, aber kein einzelner identifizierbarer Kunde.*
 
+Dieselben vier Fragen wie auf der Übersicht. Wer die Person ist, ob sie den Fall jetzt sehen darf, ob jemand außen den Bericht prüfen kann, und wo Datei, Abfrage und Auswertung liegen. Die Abläufe darunter nennen die Programme und die technischen Schritte, die dabei stehen bleiben.
+
 [🇬🇧 English below](#english)
 
 ---
@@ -72,6 +74,8 @@ Wir sagen ehrlich ob wir helfen können, und wenn ja wie.
 # Scenarios — What does this look like in practice? (English)
 
 *Composite and anonymised — based on real requirements from conversations with institutions.*
+
+The same four questions as the overview: who the person is, whether they may see the case now, whether someone outside can check the report, and where the file, the query, and the analysis sit. The stories below keep the program names and the technical steps.
 
 ---
 

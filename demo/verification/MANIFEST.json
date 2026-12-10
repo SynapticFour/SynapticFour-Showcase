@@ -2,7 +2,7 @@
   "schema_version": 1,
   "pack_kind": "synapticfour-showcase-evidence-pack",
   "pack_id": "fixtures",
-  "generated_at": "2026-08-15T17:14:13.664125Z",
+  "generated_at": "2026-12-10T13:48:53.682046Z",
   "mode": "fixtures-published",
   "showcase_root": "(portable; see repo SynapticFour-Showcase)",
   "honesty": {
@@ -58,11 +58,11 @@
       }
     },
     "drs": {
-      "object_id": "drs://ferrum-gateway:8080/01KVTCN5H7BRXN1RS4C39PDQJ1/query.vcf.gz",
+      "object_id": "drs://ferrum-gateway:8080/01M03CB216RJ2R4T2G5N1JX3X3/query.vcf.gz",
       "checksums": [
         {
           "type": "sha-256",
-          "checksum": "ff81762a18c8846a36fec407fc3b4de51a71bee4ce29a3d58ea78089e3e8fee6"
+          "checksum": "63c5c623040cf8af075322f369a99e98682f242842d61894418bba52a7cf64cd"
         }
       ]
     },
@@ -150,7 +150,7 @@
       "role": "drs_object",
       "name": "drs-object.json",
       "source": "demo/results/drs-link-example.json",
-      "sha256": "dfa9d4d3ef5290fb45e19e983163c1aab70a855b4a12ae6a8438ab12830afc81",
+      "sha256": "1873a726b9be0f923f1e5c0238b148286d04de6bd473d7c343418af86b7ce89f",
       "size_bytes": 680
     },
     {
@@ -206,8 +206,8 @@
       "role": "consent_gate",
       "name": "consent-gate-result.json",
       "source": "fixtures/ci/consent-gate/consent-gate-result.json",
-      "sha256": "2d084996287c4d05e02aaa41adc74bffe287c321e6cd9becc64bf467e3234ece",
-      "size_bytes": 784
+      "sha256": "52cb58082853f337b41ddfbeb663907e4f28589e6451c8e65e89525a7f3a0606",
+      "size_bytes": 1214
     },
     {
       "role": "gatk_rs_smoke",
@@ -241,22 +241,15 @@
       "role": "ga4gh_infra_co_deploy_harvest",
       "name": "co-deploy-harvest.json",
       "source": "co-deploy-harvest.json",
-      "sha256": "ae222b7bfa0cde6a3526299b35ffbbf6a46f1d73a60cf53e4779c095a8a18c70",
-      "size_bytes": 775
-    },
-    {
-      "role": "showcase_report",
-      "name": "showcase-report.json",
-      "source": "showcase-report.json",
-      "sha256": "eca02b61b41bd74a08ad05b5f1fa6b97ec43dadc973e49ca1c92c245b6c56664",
-      "size_bytes": 3872
+      "sha256": "421aa36813e02cb6d1969e4cbac07ffe68332beb377cd30c7a2c7751a7dd9f1d",
+      "size_bytes": 749
     },
     {
       "role": "showcase_report_md",
       "name": "showcase-report.md",
       "source": "demo/results/showcase-report-example.md",
-      "sha256": "e77932747d1f12fc7613ee7a4d4f8ff6975b9d72aa52846d20b99f597c11ed36",
-      "size_bytes": 3309
+      "sha256": "de2d882a3adeb5ce98d6dd95f6fc0e7571bc3a9ea9897d5f9a8c6f51c14c52f2",
+      "size_bytes": 3501
     }
   ]
 }

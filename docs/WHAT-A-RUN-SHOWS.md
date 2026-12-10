@@ -14,7 +14,7 @@ Checked-in files under `demo/results/` and `demo/verification/` are from runs or
 ## What a run does not show
 
 - A green fixture job is not live proof of product `main`.
-- The pins in [PINNED_VERSIONS.txt](../PINNED_VERSIONS.txt) were last refreshed on 2026-08-24. They are the published demo, not live sibling HEAD. HELIOS is pinned at tag `v0.1.1`. That pin is the published demo. It is not a statement that the current HELIOS release is `v0.1.1`.
+- The pins in [PINNED_VERSIONS.txt](../PINNED_VERSIONS.txt) were refreshed on 2026-12-10. HELIOS is tag `v0.1.3`. Solum-Demo main builds Solum `v0.1.2`. Ferrum-GA4GH-Demo main follows Ferrum `v0.3.24`. A later documentation commit on a product default branch is not this pin.
 - A green run is a technical signal for this orchestrator and those pins. It is not a certificate and not a clinical pilot.
 - Passports are not on the default golden path. The optional harvest is `make co-deploy-harvest`, through Ferrum-GA4GH-Demo.
 

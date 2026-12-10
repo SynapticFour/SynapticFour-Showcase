@@ -6,7 +6,9 @@
 
 ## Was das ist
 
-Ein **technischer Purpose-Binding-Gate**: bevor der Showcase einen Ferrum-WES-Lauf startet, prüft er bei Solum, ob für `(subject, purpose)` Consent **granted** ist.
+Solum entscheidet bei der Anfrage, ob diese Person diese Daten für diesen Zweck jetzt sehen darf. Ohne gültige Einwilligung kommt nichts zurück. Jeder Versuch, erlaubt oder abgelehnt, steht im Protokoll.
+
+Der Showcase setzt davor einen technischen Riegel: bevor ein Ferrum-WES-Lauf startet, fragt er Solum, ob für `(subject, purpose)` die Einwilligung **granted** ist.
 
 - Phenopacket-Zweckbindung als Showcase-Artefakt (PhenoFlow-Narrativ)
 - Solum `POST /v1/consent/grant` + `GET /v1/consent/status`
@@ -50,9 +52,9 @@ Optional BRA: `SHOWCASE_CONSENT_TRY_BRA=1` versucht `POST /api/v1/phenopackets` 
 
 # Consent gate (W3) — PhenoFlow purpose → Solum before WES
 
-Technical purpose-binding only — **not legal consent**.
+Solum decides, at the request, whether this person may see this data for this purpose now. Without a valid consent, nothing is returned. Every attempt, allowed or refused, is written into a log. This is a technical check. It is not a legal consent and it does not replace the institution's consent process.
 
-Orchestrator gate: grant/status before starting WES. **H2.1:** when Ferrum has `FERRUM_SOLUM__*` set, Ferrum itself returns **403** on bound DRS/WES after revoke (`make h21-teeth`, [ADR 0001](../adr/0001-solum-ferrum-consent-access.md)).
+The showcase asks Solum for grant and status before it starts WES. **H2.1:** when Ferrum has `FERRUM_SOLUM__*` set, Ferrum itself returns **403** on bound DRS/WES after revoke (`make h21-teeth`, [ADR 0001](../adr/0001-solum-ferrum-consent-access.md)).
 
 ```bash
 make consent-gate

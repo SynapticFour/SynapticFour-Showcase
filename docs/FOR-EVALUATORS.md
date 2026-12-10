@@ -11,7 +11,7 @@ The two layers are in [WHAT-A-RUN-SHOWS.md](WHAT-A-RUN-SHOWS.md). The pin file i
 ## What a run does not show
 
 - A green fixture job is not live proof of product `main`.
-- The pins were last refreshed on 2026-08-24. They are not live sibling HEAD.
+- The pins were refreshed on 2026-12-10. They are release tags, or main where the repo has no newer tag. A later documentation commit on a product default branch is not this pin.
 - A green run is not a certificate and not a clinical pilot.
 - The evidence-chain implementation plan and the coordinated portfolio roadmap are not published in this repository. The runnable Solum step that is in this clone is `make solum-stage`.
 
