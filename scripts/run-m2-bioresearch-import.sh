@@ -23,7 +23,7 @@ usage() {
 Usage: scripts/run-m2-bioresearch-import.sh [--dry-run]
 
 Imports the handoff VCF into bioresearch-assistant DRS:
-  POST {BRA_BASE_URL}/ga4gh/drs/v1/objects  (multipart name + file)
+  POST {BRA_BASE_URL}/api/v1/drs/ingest/file  (multipart name + file; BRA >= v0.2.17)
 
 Environment:
   SHOWCASE_M2_DIR         M2 artifact directory (default: ./artifacts/m2)
@@ -150,7 +150,7 @@ RESULT_JSON="$M2_DIR/m2-import-result.json"
 mkdir -p "$M2_DIR"
 
 SERVICE_INFO_URL="${BRA_BASE_URL%/}/ga4gh/drs/v1/service-info"
-UPLOAD_URL="${BRA_BASE_URL%/}/ga4gh/drs/v1/objects"
+UPLOAD_URL="${BRA_BASE_URL%/}/api/v1/drs/ingest/file"
 OBJECT_NAME="showcase-${WES_RUN_ID}-query.vcf.gz"
 
 if [[ "$DRY_RUN" == "1" ]]; then
@@ -226,7 +226,7 @@ UPLOAD_RESP="$(
 )"
 
 OBJECT_ID="$(python3 -c 'import json,sys; print(json.load(sys.stdin).get("id",""))' <<<"$UPLOAD_RESP")"
-ACCESS_URL="${BRA_BASE_URL%/}/ga4gh/drs/v1/objects/${OBJECT_ID}/access/${OBJECT_ID}"
+ACCESS_URL="${BRA_BASE_URL%/}/ga4gh/drs/v1/objects/${OBJECT_ID}/access/default"
 
 cat > "$RESULT_JSON" <<EOF
 {
