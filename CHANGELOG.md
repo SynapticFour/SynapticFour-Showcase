@@ -6,6 +6,8 @@ All notable changes to SynapticFour-Showcase are documented in this file.
 
 ### Changed
 
+- **Suite 2026.12 pins, updated 16 December 2026.** Ferrum-GA4GH-Demo `c333e07` (Ferrum v0.4.1), ga4gh-infra `ga4gh-infra-v0.2.16`, BRA `v0.2.17`, HelixTest `v0.2.1`. HELIOS, Solum-Demo and Solum unchanged. The fixture Evidence Pack and `SUITE-MANIFEST.json` are regenerated with these pins.
+- **BRA import uses BRA's DRS API.** `run-m2-bioresearch-import.sh` uploads to `POST /api/v1/drs/ingest/file` (BRA ≥ v0.2.17; the old `POST /ga4gh/drs/v1/objects` is deprecated there). The recorded access endpoint uses access id `default`, which is the id BRA gives its access method.
 - **GitHub-hosted live golden path** fails closed unless `SHOWCASE_LIVE_SIBLINGS=1`. Fixture CI remains the push check. Workstation proof is still `make golden-path`.
 - Default golden path is a **subset** (Demo + HELIOS), not live proof of product `main`. Pins follow suite 2026.08-draft.
 - HelixTest pin **v0.1.3** (`1832c04`). Optional Evidence Pack input; hosted golden path is still not a default CI proof.
