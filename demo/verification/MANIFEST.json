@@ -2,7 +2,7 @@
   "schema_version": 1,
   "pack_kind": "synapticfour-showcase-evidence-pack",
   "pack_id": "fixtures",
-  "generated_at": "2026-12-17T07:17:35.340928Z",
+  "generated_at": "2026-12-18T04:42:36.461582Z",
   "mode": "fixtures-published",
   "showcase_root": "(portable; see repo SynapticFour-Showcase)",
   "honesty": {
@@ -241,7 +241,7 @@
       "role": "ga4gh_infra_co_deploy_harvest",
       "name": "co-deploy-harvest.json",
       "source": "co-deploy-harvest.json",
-      "sha256": "1799f4c4c63950cf403ecbb6d3fca2dcde1e3b2046736197f628b024fcd712e8",
+      "sha256": "4de9584f61ca30302d40a8dd7d6c80979df4f652c3f843a641a326acc36a0c22",
       "size_bytes": 749
     },
     {

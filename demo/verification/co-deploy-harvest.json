@@ -2,7 +2,7 @@
   "schema_version": 1,
   "stage": "ga4gh_infra_co_deploy_harvest",
   "kind": "passports-co-deploy",
-  "generated_at": "2026-12-17T07:17:35.270490Z",
+  "generated_at": "2026-12-18T04:42:36.421559Z",
   "status": "ok",
   "source": "/home/claude/synapticfour-showcase/fixtures/ci/ga4gh-infra/co_deploy_results.json",
   "sha256": "eed4b3a67d5e4b43210dc39170015a7b864a7549b5d0a0121c3616b4068ba264",
