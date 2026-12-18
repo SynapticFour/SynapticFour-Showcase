@@ -4,26 +4,26 @@
 # Report drift:        ./scripts/check-pins.sh
 # Refresh this file:   ./scripts/refresh-pinned-versions.sh
 #
-# Last refreshed **2026-12-18** (Ferrum v0.5.1, Solum v0.1.5, HELIOS v0.1.4, HelixTest v0.2.3). Pins are release tags on origin/main, or the
+# Last refreshed **2026-12-18** (Ferrum v0.5.2, ga4gh-infra 0.2.17, BRA v0.2.18, Solum v0.1.5, HELIOS v0.1.4, HelixTest v0.2.3). Pins are release tags on origin/main, or the
 # main commit when that repo has no newer tag. A later documentation commit
 # on a default branch is not the pin.
 #
-# Ferrum-GA4GH-Demo main follows Ferrum v0.5.1 (d82e0da). The golden path
+# Ferrum-GA4GH-Demo main follows Ferrum v0.5.2 (beae0fc) and ga4gh-infra 0.2.17. The golden path
 # runs `./run --nextflow`.
 # HELIOS = tag v0.1.4 (security release: reports from 0.1.3 could claim more than was measured). The default branch may be a documentation commit ahead.
-# ga4gh-infra = tag ga4gh-infra-v0.2.16, the tag Ferrum v0.5.1 VERSIONS.lock
+# ga4gh-infra = tag ga4gh-infra-v0.2.17, the tag Ferrum v0.5.2 VERSIONS.lock
 # names. The default branch may be a documentation commit ahead.
-# bioresearch-assistant = tag v0.2.17.
+# bioresearch-assistant = tag v0.2.18 (Ferrum drs profile as its DRS).
 # Solum-Demo main builds Solum release v0.1.5 (security release).
-# HelixTest = tag v0.2.3, the ref in Ferrum main VERSIONS.lock (v0.5.1 names v0.2.1).
+# HelixTest = tag v0.2.3, the ref in Ferrum v0.5.2 VERSIONS.lock.
 # gatk-rs and S4MP have no release tag. The pin is main. Both are optional.
 #
 # Pins must be commits that are ancestors of origin/main (git tags preferred).
 
-Ferrum-GA4GH-Demo=61608672d8d56ec255d190d6e2cd4b29a5eb563a
+Ferrum-GA4GH-Demo=21218d45148942adc0f8278303f44c9ffb6f1041
 HELIOS=v0.1.4
-ga4gh-infra=ga4gh-infra-v0.2.16
-bioresearch-assistant=v0.2.17
+ga4gh-infra=ga4gh-infra-v0.2.17
+bioresearch-assistant=v0.2.18
 Solum-Demo=91588f837368cb4dbf67d7313cff5c8bf29481f7
 Solum-tag=v0.1.5
 HelixTest=v0.2.3
