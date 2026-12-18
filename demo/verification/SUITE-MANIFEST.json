@@ -2,15 +2,15 @@
   "schema_version": 1,
   "suite_kind": "synapticfour-showcase-integration-suite",
   "mode": "fixtures",
-  "generated_at": "2026-12-18T04:42:36.817317Z",
+  "generated_at": "2026-12-18T05:06:06.614414Z",
   "pins": {
     "Ferrum-GA4GH-Demo": "61608672d8d56ec255d190d6e2cd4b29a5eb563a",
-    "HELIOS": "v0.1.3",
+    "HELIOS": "v0.1.4",
     "ga4gh-infra": "ga4gh-infra-v0.2.16",
     "bioresearch-assistant": "v0.2.17",
-    "Solum-Demo": "09fc853284469af5f8fbc6dabbefedf76388af76",
-    "Solum-tag": "v0.1.4",
-    "HelixTest": "v0.2.2",
+    "Solum-Demo": "91588f837368cb4dbf67d7313cff5c8bf29481f7",
+    "Solum-tag": "v0.1.5",
+    "HelixTest": "v0.2.3",
     "gatk-rs": "2a4ec11ca05d3da10b54f2eaa053f01d85db052d",
     "S4MP": "a74f22f70de733e9d21d3a8b44bf06958fc27ec0"
   },
@@ -20,7 +20,7 @@
       "status": "ok",
       "hard": true,
       "detail": null,
-      "at": "2026-12-18T04:42:36.785357Z"
+      "at": "2026-12-18T05:06:06.583799Z"
     }
   ],
   "summary": {
