@@ -4,6 +4,8 @@ All notable changes to SynapticFour-Showcase are documented in this file.
 
 ## [Unreleased]
 
+- Pin Ferrum v0.5.6 (`6d32cd11`).
+
 - **Pins: Ferrum v0.5.1 and HelixTest v0.2.2.** Ferrum-GA4GH-Demo `6160867` (Ferrum v0.5.1). The fixture Evidence Pack and SUITE-MANIFEST are regenerated. ga4gh-infra stays at 0.2.16 and BRA at v0.2.17.
 
 ### Changed
