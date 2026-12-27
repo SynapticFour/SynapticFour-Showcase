@@ -4,7 +4,7 @@
 # Report drift:        ./scripts/check-pins.sh
 # Refresh this file:   ./scripts/refresh-pinned-versions.sh
 #
-# Last refreshed **2026-12-21** (Ferrum v0.5.10, ga4gh-infra 0.2.17, BRA v0.2.20, Solum v0.1.5, HELIOS v0.1.4, HelixTest v0.2.3). Pins are release tags on origin/main, or the
+# Last refreshed **2026-12-27** (Ferrum v0.5.17, ga4gh-infra 0.2.18, BRA v0.2.21, Solum v0.1.7, HELIOS v0.1.5, HelixTest v0.2.3). Pins are release tags on origin/main, or the
 # main commit when that repo has no newer tag. A later documentation commit
 # on a default branch is not the pin.
 #
@@ -21,11 +21,11 @@
 # Pins must be commits that are ancestors of origin/main (git tags preferred).
 
 Ferrum-GA4GH-Demo=504c26a85ab3edf965943f290cb277cb52d4a14c
-HELIOS=v0.1.4
-ga4gh-infra=ga4gh-infra-v0.2.17
-bioresearch-assistant=v0.2.20
-Solum-Demo=91588f837368cb4dbf67d7313cff5c8bf29481f7
-Solum-tag=v0.1.5
+HELIOS=v0.1.5
+ga4gh-infra=ga4gh-infra-v0.2.18
+bioresearch-assistant=v0.2.21
+Solum-Demo=94e159814e2f39840081b29f6743648027046d1a
+Solum-tag=v0.1.7
 HelixTest=v0.2.3
 gatk-rs=2a4ec11ca05d3da10b54f2eaa053f01d85db052d
 S4MP=a74f22f70de733e9d21d3a8b44bf06958fc27ec0
