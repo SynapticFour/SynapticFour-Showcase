@@ -20,7 +20,7 @@
 #
 # Pins must be commits that are ancestors of origin/main (git tags preferred).
 
-Ferrum-GA4GH-Demo=504c26a85ab3edf965943f290cb277cb52d4a14c
+Ferrum-GA4GH-Demo=0cdafc0159cf1650c1a1b889eb7ef2353ccc760f
 HELIOS=v0.1.5
 ga4gh-infra=ga4gh-infra-v0.2.18
 bioresearch-assistant=v0.2.21
