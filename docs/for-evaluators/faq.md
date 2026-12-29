@@ -81,17 +81,19 @@ Für einen produktiven Einsatz: Ferrum unterstützt PostgreSQL, S3-kompatiblen O
 
 ### Was kostet das?
 
-**Ferrum:** BUSL-1.1 Lizenz. Für zulässige nicht-kommerzielle Forschung und Evaluierung kostenfrei nutzbar; nach vier Jahren automatischer Wechsel zu Apache-2.0. Kommerzielle Nutzung erfordert eine schriftliche Lizenzvereinbarung.
+**Ferrum:** Apache-2.0 seit v0.3.11, kostenfrei, auch für kommerzielle Nutzung. Bezahlt werden Leistungen wie Einrichtung und Support.
+
+**Solum:** BUSL-1.1. Für nicht-kommerzielle Forschung und Lehre kostenfrei; jede Version wechselt vier Jahre nach ihrer Veröffentlichung zu Apache-2.0. Kommerzielle Nutzung erfordert eine schriftliche Lizenzvereinbarung.
 
 **HELIOS:** Apache-2.0, kostenfrei. Synaptic Four bietet optional kostenpflichtigen Support und Dashboard-Hosting — das ist Support, keine zweite Softwarelizenz.
 
-**BioResearch Assistant:** BUSL-1.1 wie Ferrum. Kommerzielle Nutzung nur mit schriftlicher Vereinbarung.
+**BioResearch Assistant:** Apache-2.0 wie Ferrum, kostenfrei, auch für kommerzielle Nutzung.
 
 Indikative Preise stehen **nicht** in diesem Repository. Nur ein schriftliches Angebot ist bindend. Kontakt: [contact@synapticfour.com](mailto:contact@synapticfour.com).
 
 ### Was passiert wenn Synaptic Four aufhört zu existieren?
 
-Eine berechtigte Frage. **Ferrum, Lab Kit und Solum** (BUSL) wechseln nach der im Lizenztext festgelegten Change Date zu Apache-2.0. **HELIOS, HelixTest und ga4gh-infra** sind bereits Apache-2.0. Der Code ist öffentlich auf GitHub. Sie sind nicht auf uns angewiesen um die Software zu betreiben.
+Eine berechtigte Frage. **Ferrum, Lab Kit, BioResearch Assistant, HELIOS, HelixTest und ga4gh-infra** sind Apache-2.0. **Solum** (BUSL) wechselt nach der im Lizenztext festgelegten Change Date zu Apache-2.0. Der Code ist öffentlich auf GitHub. Sie sind nicht auf uns angewiesen um die Software zu betreiben.
 
 ---
 
@@ -173,17 +175,19 @@ Formal compliance responsibility rests with the operator. We don't promise certi
 
 ### What does it cost?
 
-**Ferrum:** BUSL-1.1 licence. Free for permitted non-commercial research and evaluation; after four years, automatic switch to Apache-2.0. Commercial use needs a written agreement.
+**Ferrum:** Apache-2.0 since v0.3.11, free, also for commercial use. Paid are services such as setup and support.
+
+**Solum:** BUSL-1.1. Free for non-commercial research and education; each version switches to Apache-2.0 four years after its release. Commercial use needs a written agreement.
 
 **HELIOS:** Apache-2.0, free. Synaptic Four offers optional paid support and dashboard hosting — support, not a second software licence.
 
-**BioResearch Assistant:** BUSL-1.1 like Ferrum. Commercial use needs a written agreement.
+**BioResearch Assistant:** Apache-2.0 like Ferrum, free, also for commercial use.
 
 Indicative prices are **not** published in this repository. Only a written quote is binding. Contact: [contact@synapticfour.com](mailto:contact@synapticfour.com).
 
 ### What happens if Synaptic Four ceases to exist?
 
-A legitimate question. **Ferrum, Lab Kit and Solum** (BUSL) convert to Apache-2.0 after the Change Date in the licence text. **HELIOS, HelixTest and ga4gh-infra** are already Apache-2.0. The code is public on GitHub. You are not dependent on us to operate the software.
+A legitimate question. **Ferrum, Lab Kit, BioResearch Assistant, HELIOS, HelixTest and ga4gh-infra** are Apache-2.0. **Solum** (BUSL) converts to Apache-2.0 after the Change Date in the licence text. The code is public on GitHub. You are not dependent on us to operate the software.
 
 ---
 

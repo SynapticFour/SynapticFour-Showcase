@@ -61,7 +61,8 @@ Wenn Sie evaluiert haben — egal ob positiv, negativ, oder „hat nicht gepasst
 
 ## Stabilitäts-Versprechen
 
-- **BUSL-1.1 → Apache-2.0:** Ferrum und BioResearch Assistant wechseln nach vier Jahren automatisch zu Apache-2.0. Im Lizenztext festgelegt.
+- **Apache-2.0:** Ferrum (seit v0.3.11), Ferrum Lab Kit und BioResearch Assistant sind Apache-2.0.
+- **BUSL-1.1 → Apache-2.0:** Jede Version von Solum wechselt vier Jahre nach ihrer Veröffentlichung zu Apache-2.0. Im Lizenztext festgelegt.
 - **HELIOS-Kern:** Bleibt Apache-2.0.
 - **Breaking Changes:** Werden in den Upstream-Repos angekündigt, nicht still eingespielt.
 
@@ -125,7 +126,8 @@ If you've evaluated — positive, negative, or "didn't fit" — write to us. We'
 
 ## Stability commitments
 
-- **BUSL-1.1 → Apache-2.0:** Ferrum and BioResearch Assistant switch to Apache-2.0 after four years. Stated in the licence text.
+- **Apache-2.0:** Ferrum (since v0.3.11), Ferrum Lab Kit and BioResearch Assistant are Apache-2.0.
+- **BUSL-1.1 → Apache-2.0:** Each version of Solum switches to Apache-2.0 four years after its release. Stated in the licence text.
 - **HELIOS core:** Stays Apache-2.0.
 - **Breaking changes:** Announced in upstream repos, never silently introduced.
 

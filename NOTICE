@@ -8,15 +8,17 @@ Sibling products that the Showcase *orchestrates* are separately licensed.
 Cloning or running this repo does **not** grant rights to those products
 beyond their own licenses:
 
-- Ferrum — Business Source License 1.1 (converts to Apache-2.0 after 4 years)
-- Solum — Business Source License 1.1 (same conversion)
-- BioResearch Assistant — Business Source License 1.1 (same conversion)
+- Ferrum — Apache License 2.0 (since v0.3.11)
+- BioResearch Assistant — Apache License 2.0
+- Solum — Business Source License 1.1 (converts to Apache-2.0 after 4 years)
 - HELIOS (core) — Apache License 2.0
 - Ferrum-GA4GH-Demo, Solum-Demo, ga4gh-infra, HelixTest, gatk-rs, S4MP —
   see each repository’s LICENSE file
 
-Commercial use of BUSL-licensed products requires a license from
-Synaptic Four (contact@synapticfour.com) except as permitted by BUSL
-(non-production / additional use grant in those files).
+Commercial use of Solum requires a license from Synaptic Four
+(contact@synapticfour.com) except as permitted by the Additional Use Grant
+in its LICENSE file. Older versions of Ferrum and BioResearch Assistant
+keep the Business Source License 1.1 they were released under; see
+LICENSING-HISTORY.md in those repositories.
 
 No NOTICE file in a sibling repo is superseded by this file.

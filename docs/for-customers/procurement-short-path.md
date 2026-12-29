@@ -5,7 +5,7 @@
 
 | Question | Short answer | Where to verify |
 |----------|--------------|-----------------|
-| What is licensed? | Customer-hosted software (BUSL products) plus optional support; not SaaS custody of your data | [overview.md](overview.md) · product LICENSE files |
+| What is licensed? | Customer-hosted software (Ferrum and most others Apache-2.0, Solum BUSL-1.1) plus optional support; not SaaS custody of your data | [overview.md](overview.md) · product LICENSE files |
 | Cloud lock-in? | Designed for on-prem / sovereign deployments; customer holds keys | [key-custody.md](key-custody.md) · [co-custody.md](co-custody.md) |
 | Certificates included? | **No** — technical evidence artefacts, not ISO/EHDS/MDR certificates | [legal/README.md](legal/README.md) · [compliance-framing.md](compliance-framing.md) |
 | How do we prove claims? | Re-run Showcase golden path / Evidence Pack; optional HelixTest | [evidence-pack.md](evidence-pack.md) |
