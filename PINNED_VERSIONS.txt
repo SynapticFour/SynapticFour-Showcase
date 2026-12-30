@@ -4,28 +4,29 @@
 # Report drift:        ./scripts/check-pins.sh
 # Refresh this file:   ./scripts/refresh-pinned-versions.sh
 #
-# Last refreshed **2026-12-27** (Ferrum v0.5.17, ga4gh-infra 0.2.18, BRA v0.2.21, Solum v0.1.7, HELIOS v0.1.5, HelixTest v0.2.3). Pins are release tags on origin/main, or the
+# Last refreshed **2026-12-30** (Ferrum v0.5.20, ga4gh-infra 0.2.19, BRA v0.2.22, Solum v0.1.8, HELIOS v0.2.0, HelixTest v0.2.3). Pins are release tags on origin/main, or the
 # main commit when that repo has no newer tag. A later documentation commit
 # on a default branch is not the pin.
 #
-# Ferrum-GA4GH-Demo main follows Ferrum v0.5.10 (6706c7b) and ga4gh-infra 0.2.17. The golden path
+# Ferrum-GA4GH-Demo main follows Ferrum v0.5.20 (65c57c8) and ga4gh-infra 0.2.19. The golden path
 # runs `./run --nextflow`.
-# HELIOS = tag v0.1.4 (security release: reports from 0.1.3 could claim more than was measured). The default branch may be a documentation commit ahead.
-# ga4gh-infra = tag ga4gh-infra-v0.2.17, the tag Ferrum v0.5.10 VERSIONS.lock
-# names. The default branch may be a documentation commit ahead.
-# bioresearch-assistant = tag v0.2.20 (Ferrum compute profile as its DRS and WES; no DRS of its own).
-# Solum-Demo main builds Solum release v0.1.5 (security release).
-# HelixTest = tag v0.2.3, the ref in Ferrum v0.5.10 VERSIONS.lock.
+# HELIOS = tag v0.2.0 (PyPI helios-audit==0.2.0). There is no 0.1.5 on PyPI: that tag carried version 0.1.4 inside. The default branch may be a documentation commit ahead.
+# ga4gh-infra = tag ga4gh-infra-v0.2.19, the tag Ferrum v0.5.20 VERSIONS.lock
+# names. The :0.2.18 images announce 0.2.17 in their service-info, because the crates
+# were not bumped for that tag. The default branch may be a documentation commit ahead.
+# bioresearch-assistant = tag v0.2.22 (Ferrum compute profile as its DRS and WES; no DRS of its own).
+# Solum-Demo main builds Solum release v0.1.8.
+# HelixTest = tag v0.2.3, the ref in Ferrum v0.5.20 VERSIONS.lock.
 # gatk-rs and S4MP have no release tag. The pin is main. Both are optional.
 #
 # Pins must be commits that are ancestors of origin/main (git tags preferred).
 
-Ferrum-GA4GH-Demo=0cdafc0159cf1650c1a1b889eb7ef2353ccc760f
-HELIOS=v0.1.5
-ga4gh-infra=ga4gh-infra-v0.2.18
-bioresearch-assistant=v0.2.21
-Solum-Demo=94e159814e2f39840081b29f6743648027046d1a
-Solum-tag=v0.1.7
+Ferrum-GA4GH-Demo=0dcb31038d328805a0381ca3ecf2a04426ed9930
+HELIOS=v0.2.0
+ga4gh-infra=ga4gh-infra-v0.2.19
+bioresearch-assistant=v0.2.22
+Solum-Demo=cfcc163966ed4c9ed01602186a9c127b2c882227
+Solum-tag=v0.1.8
 HelixTest=v0.2.3
 gatk-rs=2a4ec11ca05d3da10b54f2eaa053f01d85db052d
 S4MP=a74f22f70de733e9d21d3a8b44bf06958fc27ec0
