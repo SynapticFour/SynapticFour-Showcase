@@ -4,6 +4,8 @@ All notable changes to SynapticFour-Showcase are documented in this file.
 
 ## [Unreleased]
 
+- **Licence texts:** Ferrum, Ferrum Lab Kit and BioResearch Assistant were still named as BUSL-1.1. They are Apache-2.0. Solum stays BUSL-1.1.
+
 - Pin Ferrum v0.5.7 (`9fde0000`).
 
 - Pin Ferrum v0.5.6 (`6d32cd11`).

@@ -73,7 +73,7 @@ The complete list is [docs/README.md](docs/README.md).
 
 ## Licence
 
-This repository is Apache License 2.0. The file is [LICENSE](LICENSE). Product repositories keep their own licences. The commercial cores are BUSL-1.1.
+This repository is Apache License 2.0. The file is [LICENSE](LICENSE). Product repositories keep their own licences. Ferrum, Ferrum Lab Kit, BioResearch Assistant and HELIOS are Apache-2.0. Solum is BUSL-1.1.
 
 ## Cite
 

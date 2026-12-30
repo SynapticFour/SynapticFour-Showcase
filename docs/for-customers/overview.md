@@ -25,7 +25,7 @@ open demo/verification/README.md      # eingefrorene Evidenz im Repo
 
 | Produkt / Repo | Zweck (eine Zeile) | Reife / Hinweis |
 |----------------|--------------------|-----------------|
-| **Ferrum** | Datei, Abfrage und Auswertung (DRS, WES, TES) | **Produkt** (BUSL) |
+| **Ferrum** | Datei, Abfrage und Auswertung (DRS, WES, TES) | **Produkt** (Apache-2.0) |
 | **ga4gh-infra** | Wer diese Person ist (Passports, DUO, ADS) | **Produkt**, Apache open-core — Co-Deploy via Demo `./run --with-infra` |
 | **Solum / Solum-Demo** | Ob diese Person diesen Fall jetzt sehen darf. Ohne Einwilligung kommt nichts zurück. | **Produkt** / Proof-Walkthrough |
 | **bioresearch-assistant (BRA)** | Researcher workbench | **Produkt** — optional im Showcase |
