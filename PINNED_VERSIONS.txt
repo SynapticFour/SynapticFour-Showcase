@@ -4,28 +4,28 @@
 # Report drift:        ./scripts/check-pins.sh
 # Refresh this file:   ./scripts/refresh-pinned-versions.sh
 #
-# Last refreshed **2026-12-30** (Ferrum v0.5.20, ga4gh-infra 0.2.19, BRA v0.2.22, Solum v0.1.8, HELIOS v0.2.0, HelixTest v0.2.3). Pins are release tags on origin/main, or the
+# Last refreshed **2026-12-30** (Ferrum v0.5.21, ga4gh-infra 0.2.19, BRA v0.2.23, Solum v0.1.8, HELIOS v0.2.0, HelixTest v0.2.3). Pins are release tags on origin/main, or the
 # main commit when that repo has no newer tag. A later documentation commit
 # on a default branch is not the pin.
 #
-# Ferrum-GA4GH-Demo main follows Ferrum v0.5.20 (65c57c8) and ga4gh-infra 0.2.19. The golden path
+# Ferrum-GA4GH-Demo main follows Ferrum v0.5.21 (44b3af7) and ga4gh-infra 0.2.19. The golden path
 # runs `./run --nextflow`.
 # HELIOS = tag v0.2.0 (PyPI helios-audit==0.2.0). There is no 0.1.5 on PyPI: that tag carried version 0.1.4 inside. The default branch may be a documentation commit ahead.
-# ga4gh-infra = tag ga4gh-infra-v0.2.19, the tag Ferrum v0.5.20 VERSIONS.lock
+# ga4gh-infra = tag ga4gh-infra-v0.2.19, the tag Ferrum v0.5.21 VERSIONS.lock
 # names. The :0.2.18 images announce 0.2.17 in their service-info, because the crates
 # were not bumped for that tag. The default branch may be a documentation commit ahead.
-# bioresearch-assistant = tag v0.2.22 (Ferrum compute profile as its DRS and WES; no DRS of its own).
+# bioresearch-assistant = tag v0.2.23 (Ferrum compute profile as its DRS and WES; no DRS of its own).
 # Solum-Demo main builds Solum release v0.1.8.
-# HelixTest = tag v0.2.3, the ref in Ferrum v0.5.20 VERSIONS.lock.
+# HelixTest = tag v0.2.3, the ref in Ferrum v0.5.21 VERSIONS.lock.
 # gatk-rs and S4MP have no release tag. The pin is main. Both are optional.
 #
 # Pins must be commits that are ancestors of origin/main (git tags preferred).
 
-Ferrum-GA4GH-Demo=0dcb31038d328805a0381ca3ecf2a04426ed9930
+Ferrum-GA4GH-Demo=38640e4e82a60ee2bc4e9a28f380502b6dfe8e93
 HELIOS=v0.2.0
 ga4gh-infra=ga4gh-infra-v0.2.19
-bioresearch-assistant=v0.2.22
-Solum-Demo=cfcc163966ed4c9ed01602186a9c127b2c882227
+bioresearch-assistant=v0.2.23
+Solum-Demo=347bacae90487941b173722079d49c92e332792f
 Solum-tag=v0.1.8
 HelixTest=v0.2.3
 gatk-rs=2a4ec11ca05d3da10b54f2eaa053f01d85db052d
