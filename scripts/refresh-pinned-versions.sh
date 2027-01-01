@@ -39,6 +39,7 @@ rev_or_unknown() {
   echo "# HelixTest is optional (Evidence Pack / conformance gate)."
   echo "# ga4gh-infra is optional (Passports co-deploy via Ferrum-GA4GH-Demo --with-infra)."
   echo "# gatk-rs / S4MP are optional W4 (Alpha smoke + port-diff sidecar; soft-fail)."
+  echo "# The S4MP repository is not public. Without access, the showcase uses fixtures/ci/s4mp."
   echo ""
   echo "Ferrum-GA4GH-Demo=$(rev_or_unknown "$DEMO")"
   echo "HELIOS=$(rev_or_unknown "$HELI")"
