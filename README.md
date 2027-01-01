@@ -16,7 +16,7 @@ For someone checking how the pinned products sit together, and for someone who n
 ## Limits
 
 - A green fixture job is not live proof of product `main`.
-- [PINNED_VERSIONS.txt](PINNED_VERSIONS.txt) was refreshed on 2027-01-01 (Ferrum v0.5.23, ga4gh-infra 0.2.19, BRA v0.2.23, Solum v0.1.8, HELIOS v0.4.1, HelixTest v0.2.3). HELIOS is tag `v0.4.1`. Solum-Demo main builds Solum `v0.1.8`. Ferrum-GA4GH-Demo main follows Ferrum `v0.5.23`. The golden path runs that demo with Nextflow, then HELIOS.
+- [PINNED_VERSIONS.txt](PINNED_VERSIONS.txt) was refreshed on 2027-01-01 (Ferrum v0.5.25, ga4gh-infra 0.2.19, BRA v0.2.23, Solum v0.1.8, HELIOS v0.4.1, HelixTest v0.2.3). HELIOS is tag `v0.4.1`. Solum-Demo main builds Solum `v0.1.8`. Ferrum-GA4GH-Demo main follows Ferrum `v0.5.25`. The golden path runs that demo with Nextflow, then HELIOS.
 - Solum and BioResearch Assistant are opt-in (`SHOWCASE_ENABLE_SOLUM=1` or `make solum-stage`).
 - A green run is a technical signal for this orchestrator and those pins. It is not a certificate and not a clinical pilot.
 - This repository is not legal advice and not GA4GH certification.
