@@ -1,5 +1,7 @@
 # gatk-rs / S4MP (optional W4 path)
 
+> The S4MP repository is not public. You cannot clone it. The showcase then uses the sample report in `fixtures/ci/s4mp/`, which is marked as a sample.
+
 Optional **stress / port-evidence** stages for SynapticFour-Showcase. They do **not** replace the default Ferrum Nextflow GIAB story (Broad GATK via WES + HELIOS).
 
 ## Decision (memo)

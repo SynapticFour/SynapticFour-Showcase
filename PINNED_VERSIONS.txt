@@ -18,6 +18,7 @@
 # Solum-Demo main builds Solum release v0.1.8.
 # HelixTest = tag v0.2.3, the ref in Ferrum v0.5.23 VERSIONS.lock.
 # gatk-rs and S4MP have no release tag. The pin is main. Both are optional.
+# The S4MP repository is not public. Without access, the showcase uses fixtures/ci/s4mp.
 #
 # Pins must be commits that are ancestors of origin/main (git tags preferred).
 
