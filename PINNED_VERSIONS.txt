@@ -4,27 +4,27 @@
 # Report drift:        ./scripts/check-pins.sh
 # Refresh this file:   ./scripts/refresh-pinned-versions.sh
 #
-# Last refreshed **2027-01-01** (Ferrum v0.5.26, ga4gh-infra 0.2.19, BRA v0.2.24, Solum v0.1.9, HELIOS v0.4.1, HelixTest v0.2.3). Pins are release tags on origin/main, or the
+# Last refreshed **2027-01-02** (Ferrum v0.5.27, ga4gh-infra 0.2.20, BRA v0.2.24, Solum v0.1.9, HELIOS v0.4.1, HelixTest v0.2.3). Pins are release tags on origin/main, or the
 # main commit when that repo has no newer tag. A later documentation commit
 # on a default branch is not the pin.
 #
-# Ferrum-GA4GH-Demo main follows Ferrum v0.5.26 (650f00b) and ga4gh-infra 0.2.19. The golden path
+# Ferrum-GA4GH-Demo main follows Ferrum v0.5.27 (cc0a416) and ga4gh-infra 0.2.20. The golden path
 # runs `./run --nextflow`.
 # HELIOS = tag v0.4.1 (PyPI helios-audit==0.4.1). There is no 0.1.5 on PyPI: that tag carried version 0.1.4 inside. The default branch may be a documentation commit ahead.
-# ga4gh-infra = tag ga4gh-infra-v0.2.19, the tag Ferrum v0.5.26 VERSIONS.lock
+# ga4gh-infra = tag ga4gh-infra-v0.2.20, the tag Ferrum v0.5.27 VERSIONS.lock
 # names. The :0.2.18 images announce 0.2.17 in their service-info, because the crates
 # were not bumped for that tag. The default branch may be a documentation commit ahead.
 # bioresearch-assistant = tag v0.2.24 (Ferrum compute profile as its DRS and WES; no DRS of its own).
 # Solum-Demo main builds Solum release v0.1.9.
-# HelixTest = tag v0.2.3, the ref in Ferrum v0.5.26 VERSIONS.lock.
+# HelixTest = tag v0.2.3, the ref in Ferrum v0.5.27 VERSIONS.lock.
 # gatk-rs and S4MP have no release tag. The pin is main. Both are optional.
 # The S4MP repository is not public. Without access, the showcase uses fixtures/ci/s4mp.
 #
 # Pins must be commits that are ancestors of origin/main (git tags preferred).
 
-Ferrum-GA4GH-Demo=a3c51a6744a94fbb83b2c65ec3e99351fca96dfc
+Ferrum-GA4GH-Demo=af9dc5186e73977427688f25841511a99bcbcc01
 HELIOS=v0.4.1
-ga4gh-infra=ga4gh-infra-v0.2.19
+ga4gh-infra=ga4gh-infra-v0.2.20
 bioresearch-assistant=v0.2.24
 Solum-Demo=795c3291f17dd27efab97fe26b4a1faec657e097
 Solum-tag=v0.1.9
